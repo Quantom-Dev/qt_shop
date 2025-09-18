@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop System</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="shop-container" id="shop-container">
+        <div class="shop-dashboard">
+            <div class="shop-contain">
+                <div class="shop-header">
+                    <div class="shop-left">
+                        <div class="title" id="shop-name">BOUTIQUE</div>
+                        <div class="filters" id="categories-list">
+                            <div class="shop-filter selected" data-category="all">Tout</div>
+                        </div>
+                    </div>
+                    <div class="shop-right">
+                        <input type="text" class="search-bar" id="search-input" placeholder="Rechercher...">
+                        <div class="select-menu">
+                            <div class="select" id="sort-select">
+                                <span>Trier par:</span> <span id="sort-value">Prix</span>
+                                <div class="select-arrow">▼</div>
+                            </div>
+                            <div class="options" style="display: none;">
+                                <div class="option" data-sort="name-asc">Nom (A-Z)</div>
+                                <div class="option" data-sort="name-desc">Nom (Z-A)</div>
+                                <div class="option" data-sort="price-asc">Prix (croissant)</div>
+                                <div class="option" data-sort="price-desc">Prix (décroissant)</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="shop-content">
+                    <div class="shop-content-left" id="products-list">
+                    </div>
+                    <div class="shop-content-right">
+                        <div class="shop-content-right-basket">
+                            <div class="shop-content-right-items" id="cart-items">
+                                <div class="cart-empty">Votre panier est vide</div>
+                            </div>
+                            <div class="shop-content-right-buy" id="checkout-button">
+                                <i class="fas fa-shopping-cart"></i> PAYER - TOTAL: <span id="cart-total-price">0$</span>
+                            </div>
+                        </div>
+                        <div class="shop-content-right-paymentmethod" id="payment-methods" style="display: none;">
+                            <button class="shop-content-button" data-method="cash" id="pay-cash">
+                                <i class="fas fa-money-bill-wave"></i> PAYER EN ESPÈCES
+                            </button>
+                            <button class="shop-content-button" data-method="bank" id="pay-bank">
+                                <i class="fas fa-credit-card"></i> PAYER PAR CARTE
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="notification" class="hidden">
+            <div id="notification-content">
+                <i id="notification-icon" class="fas fa-check-circle"></i>
+                <span id="notification-message">Notification</span>
+            </div>
+        </div>
+        <div id="close-button" class="shop-close-button">
+            <i class="fas fa-times"></i>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
